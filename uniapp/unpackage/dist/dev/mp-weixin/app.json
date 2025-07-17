@@ -1,0 +1,53 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/message/index",
+    "pages/customer/index",
+    "pages/application/index",
+    "pages/profile/index",
+    "pages/customer/detail",
+    "pages/customer/record",
+    "pages/customer/outingApply",
+    "pages/customer/checkoutApply",
+    "pages/customer/dietConfig"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#b0b0b0",
+    "selectedColor": "#007aff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/message/index",
+        "iconPath": "static/tabbar/message.png",
+        "selectedIconPath": "static/tabbar/message_selected.png",
+        "text": "消息"
+      },
+      {
+        "pagePath": "pages/customer/index",
+        "iconPath": "static/tabbar/customer.png",
+        "selectedIconPath": "static/tabbar/customer_selected.png",
+        "text": "客户"
+      },
+      {
+        "pagePath": "pages/application/index",
+        "iconPath": "static/tabbar/application.png",
+        "selectedIconPath": "static/tabbar/application_selected.png",
+        "text": "申请"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile_selected.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

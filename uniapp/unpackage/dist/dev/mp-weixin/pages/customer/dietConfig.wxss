@@ -1,0 +1,134 @@
+
+.diet-config-main {
+  padding: 32px 18px 0 18px;
+  background: #f7fafd;
+  min-height: 100vh;
+}
+.page-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #007aff;
+  margin-bottom: 12px;
+}
+.customer-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  background: linear-gradient(135deg, #4fc3f7 0%, #007aff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.beautify-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  margin-bottom: 22px;
+  padding: 20px 18px 16px 18px;
+  border: none;
+  transition: box-shadow 0.3s;
+  position: relative;
+}
+.beautify-card:after {
+  content: '';
+  display: block;
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, #e0eafc 0%, #b3d8ff 100%);
+  opacity: 0.3;
+}
+.card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #007aff;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.info-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+.label {
+  color: #4682b4;
+  min-width: 100px;
+  font-weight: 600;
+  text-align: left;
+}
+.value {
+  color: #222;
+  font-weight: 500;
+  margin-left: 8px;
+  flex: 1;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.loading-tips, .empty-tips {
+  color: #aaa;
+  text-align: center;
+  padding: 24px 0;
+  font-size: 16px;
+}
+.cycle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-section {
+  margin-bottom: 16px;
+}
+.need-textarea {
+  width: 100%;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  background: #fafdff;
+  min-height: 120px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+.char-count {
+  text-align: right;
+  color: #999;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+.save-btn {
+  background: linear-gradient(135deg, #4fc3f7 0%, #007aff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 32px;
+  box-shadow: 0 2px 8px rgba(0, 122, 255, 0.2);
+  transition: all 0.3s;
+}
+.save-btn:active {
+  background: #007aff;
+  transform: translateY(1px);
+  box-shadow: 0 1px 3px rgba(0, 122, 255, 0.3);
+}
+.save-btn:disabled {
+  background: #ccc;
+  color: #666;
+  box-shadow: none;
+}

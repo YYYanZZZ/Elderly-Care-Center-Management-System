@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/BedService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/BedService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/CustomerService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/CustomerService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/UserService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/UserService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/BedService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/BedService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/CareService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/CareService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/CustomerService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/CustomerService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/FoodService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/FoodService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/ManagerService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/ManagerService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/UserService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/UserService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo2/Service/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

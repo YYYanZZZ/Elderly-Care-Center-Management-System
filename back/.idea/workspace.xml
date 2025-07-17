@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f596456e-8554-46ac-bf41-578fb9fd8ed7" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/demo2/Gateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Model/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/BedService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/src/main/java/com/neuedu/careservice/config/MybatisPlusConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/src/main/java/com/neuedu/careservice/config/RedisConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/src/main/java/com/neuedu/careservice/config/WebMvcConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/src/main/java/com/neuedu/careservice/interceptor/JWTInterceptor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CareService/src/main/java/com/neuedu/careservice/interceptor/JWTUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/CustomerService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/FoodService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/ManagerService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/UserService/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/Service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo2/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/demo2" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="$PROJECT_DIR$/../../maven/apache-maven-3.9.4" />
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="2yArAga83wkAQXS05gXtNHrOIdQ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17 zsb&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/实训/demo2/demo2/Gateway&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;模块&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15039062&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;8328842d289942c5feb01f556092d613&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\实训\demo2\demo2\Gateway" />
+      <recent name="E:\实训\demo2\demo2\Service\BedService" />
+      <recent name="E:\实训\demo2\demo2\Service\CareService" />
+      <recent name="E:\实训\demo2\demo2\Service\CustomerService" />
+      <recent name="E:\实训\demo2\demo2\Service\FoodService" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+      <recent name="com.neu.managerservice" />
+      <recent name="com.neuedu.careservice" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.UserServiceApplication">
+    <configuration name="BedServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="BedService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.bedservice.BedServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CareServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="CareService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.careservice.CareServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CustomerServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="CustomerService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.customerservice.CustomerServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FoodServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <option name="ALTERNATIVE_JRE_PATH" value="17 zsb" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <module name="FoodService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.foodservice.FoodServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayMainApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.gateway.GatewayMainApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ManagerServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="ManagerService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neu.managerservice.ManagerServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="UserService" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.neuedu.userservice.UserServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.BedServiceApplication" />
+      <item itemvalue="Spring Boot.CareServiceApplication" />
+      <item itemvalue="Spring Boot.FoodServiceApplication" />
+      <item itemvalue="Spring Boot.CustomerServiceApplication" />
+      <item itemvalue="Spring Boot.GatewayMainApplication" />
+      <item itemvalue="Spring Boot.ManagerServiceApplication" />
+      <item itemvalue="Spring Boot.UserServiceApplication" />
+    </list>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="SshConsoleOptionsProvider">
+    <option name="myEncoding" value="UTF-8" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="f596456e-8554-46ac-bf41-578fb9fd8ed7" name="更改" comment="" />
+      <created>1749288081186</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1749288081186</updated>
+      <workItem from="1749288083568" duration="123000" />
+      <workItem from="1749288215419" duration="195000" />
+      <workItem from="1749288430773" duration="15797000" />
+      <workItem from="1749348802348" duration="32260000" />
+      <workItem from="1749432087306" duration="14269000" />
+      <workItem from="1749462055448" duration="5754000" />
+      <workItem from="1749468049639" duration="7074000" />
+      <workItem from="1749477440559" duration="4162000" />
+      <workItem from="1749518431533" duration="21634000" />
+      <workItem from="1749604622458" duration="11941000" />
+      <workItem from="1749691174150" duration="9176000" />
+      <workItem from="1749777530445" duration="7379000" />
+      <workItem from="1749969424182" duration="6462000" />
+      <workItem from="1750036780184" duration="20980000" />
+      <workItem from="1750123136831" duration="17830000" />
+      <workItem from="1750153577927" duration="13209000" />
+      <workItem from="1750216994234" duration="733000" />
+      <workItem from="1751332992932" duration="8173000" />
+      <workItem from="1751360391405" duration="9234000" />
+      <workItem from="1751419573889" duration="4893000" />
+      <workItem from="1751865940185" duration="7461000" />
+      <workItem from="1751942244622" duration="6022000" />
+      <workItem from="1751964991136" duration="721000" />
+      <workItem from="1751975864666" duration="1487000" />
+      <workItem from="1752025468255" duration="2055000" />
+      <workItem from="1752053778203" duration="2279000" />
+      <workItem from="1752057887854" duration="823000" />
+      <workItem from="1752110420210" duration="5492000" />
+      <workItem from="1752460219503" duration="5332000" />
+      <workItem from="1752468855832" duration="1994000" />
+      <workItem from="1752474784439" duration="1950000" />
+      <workItem from="1752483841427" duration="1981000" />
+      <workItem from="1752542417615" duration="12437000" />
+      <workItem from="1752571278156" duration="2086000" />
+      <workItem from="1752628642655" duration="7956000" />
+      <workItem from="1752658073885" duration="1635000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

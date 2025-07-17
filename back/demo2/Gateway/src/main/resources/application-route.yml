@@ -1,0 +1,31 @@
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: user-route
+          uri: lb://UserService
+          predicates:
+            - Path=/userservice/**
+        - id: customer-route
+          uri: lb://CustomerService
+          predicates:
+            - Path=/customerservice/**
+        - id: bed-route
+          uri: lb://BedService
+          predicates:
+            - Path=/bedservice/**
+        - id: care-route
+          uri: lb://CareService
+          predicates:
+            - Path=/careservice/**
+        - id: manager-route
+          uri: lb://ManagerService
+          predicates:
+            - Path=/managerservice/**
+        - id: food_route
+          uri: lb://FoodService
+          predicates:
+            - Path=/foodservice/**
+
+
+

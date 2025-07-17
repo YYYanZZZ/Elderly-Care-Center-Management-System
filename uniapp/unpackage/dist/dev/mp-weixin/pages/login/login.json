@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "登录/注册",
+  "usingComponents": {
+    "uni-icons": "../../node-modules/@dcloudio/uni-ui/lib/uni-icons/uni-icons"
+  }
+}

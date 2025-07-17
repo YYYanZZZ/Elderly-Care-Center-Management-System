@@ -1,0 +1,103 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录/注册"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "消息提醒"
+			}
+		},
+		{
+			"path": "pages/customer/index",
+			"style": {
+				"navigationBarTitleText": "客户列表"
+			}
+		},
+		{
+			"path": "pages/application/index",
+			"style": {
+				"navigationBarTitleText": "申请列表"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/customer/detail",
+			"style": {
+				"navigationBarTitleText": "客户详情"
+			}
+		},
+		{
+			"path": "pages/customer/record",
+			"style": {
+				"navigationBarTitleText": "护理记录"
+			}
+		},
+		{
+			"path": "pages/customer/outingApply",
+			"style": {
+				"navigationBarTitleText": "外出申请"
+			}
+		},
+		{
+			"path": "pages/customer/checkoutApply",
+			"style": {
+				"navigationBarTitleText": "退住申请"
+			}
+		},
+		{
+			"path": "pages/customer/dietConfig",
+			"style": {
+				"navigationBarTitleText": "膳食配置"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#b0b0b0",
+		"selectedColor": "#007aff",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/message/index",
+				"iconPath": "static/tabbar/message.png",
+				"selectedIconPath": "static/tabbar/message_selected.png",
+				"text": "消息"
+			},
+			{
+				"pagePath": "pages/customer/index",
+				"iconPath": "static/tabbar/customer.png",
+				"selectedIconPath": "static/tabbar/customer_selected.png",
+				"text": "客户"
+			},
+			{
+				"pagePath": "pages/application/index",
+				"iconPath": "static/tabbar/application.png",
+				"selectedIconPath": "static/tabbar/application_selected.png",
+				"text": "申请"
+			},
+			{
+				"pagePath": "pages/profile/index",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile_selected.png",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
